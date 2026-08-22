@@ -1,0 +1,4119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d9" for="edge" attr.name="edge_type" attr.type="string"/>
+<key id="d8" for="edge" attr.name="line" attr.type="string"/>
+<key id="d7" for="edge" attr.name="distance_km" attr.type="double"/>
+<key id="d6" for="edge" attr.name="minutes" attr.type="double"/>
+<key id="d5" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d4" for="node" attr.name="lon" attr.type="double"/>
+<key id="d3" for="node" attr.name="lat" attr.type="double"/>
+<key id="d2" for="node" attr.name="physical_station" attr.type="string"/>
+<key id="d1" for="node" attr.name="line" attr.type="string"/>
+<key id="d0" for="node" attr.name="station" attr.type="string"/>
+<graph edgedefault="undirected"><node id="서울_1">
+  <data key="d0">서울</data>
+  <data key="d1">1</data>
+  <data key="d2">서울</data>
+  <data key="d3">37.55315</data>
+  <data key="d4">126.972533</data>
+</node>
+<node id="시청_1">
+  <data key="d0">시청</data>
+  <data key="d1">1</data>
+  <data key="d2">시청</data>
+  <data key="d3">37.56359</data>
+  <data key="d4">126.975407</data>
+</node>
+<node id="종각_1">
+  <data key="d0">종각</data>
+  <data key="d1">1</data>
+  <data key="d2">종각</data>
+  <data key="d3">37.570203</data>
+  <data key="d4">126.983116</data>
+</node>
+<node id="종로3가_1">
+  <data key="d0">종로3가</data>
+  <data key="d1">1</data>
+  <data key="d2">종로3가</data>
+  <data key="d3">37.570429</data>
+  <data key="d4">126.992095</data>
+</node>
+<node id="종로5가_1">
+  <data key="d0">종로5가</data>
+  <data key="d1">1</data>
+  <data key="d2">종로5가</data>
+  <data key="d3">37.570971</data>
+  <data key="d4">127.0019</data>
+</node>
+<node id="동대문_1">
+  <data key="d0">동대문</data>
+  <data key="d1">1</data>
+  <data key="d2">동대문</data>
+  <data key="d3">37.57179</data>
+  <data key="d4">127.011383</data>
+</node>
+<node id="동묘앞_1">
+  <data key="d0">동묘앞</data>
+  <data key="d1">1</data>
+  <data key="d2">동묘앞</data>
+  <data key="d3">37.573265</data>
+  <data key="d4">127.016459</data>
+</node>
+<node id="신설동_1">
+  <data key="d0">신설동</data>
+  <data key="d1">1</data>
+  <data key="d2">신설동</data>
+  <data key="d3">37.576117</data>
+  <data key="d4">127.02471</data>
+</node>
+<node id="제기동_1">
+  <data key="d0">제기동</data>
+  <data key="d1">1</data>
+  <data key="d2">제기동</data>
+  <data key="d3">37.578116</data>
+  <data key="d4">127.034902</data>
+</node>
+<node id="청량리_1">
+  <data key="d0">청량리</data>
+  <data key="d1">1</data>
+  <data key="d2">청량리</data>
+  <data key="d3">37.580148</data>
+  <data key="d4">127.045063</data>
+</node>
+<node id="시청_2">
+  <data key="d0">시청</data>
+  <data key="d1">2</data>
+  <data key="d2">시청</data>
+  <data key="d3">37.563534</data>
+  <data key="d4">126.975271</data>
+</node>
+<node id="을지로입구_2">
+  <data key="d0">을지로입구</data>
+  <data key="d1">2</data>
+  <data key="d2">을지로입구</data>
+  <data key="d3">37.565998</data>
+  <data key="d4">126.982569</data>
+</node>
+<node id="을지로3가_2">
+  <data key="d0">을지로3가</data>
+  <data key="d1">2</data>
+  <data key="d2">을지로3가</data>
+  <data key="d3">37.566292</data>
+  <data key="d4">126.991773</data>
+</node>
+<node id="을지로4가_2">
+  <data key="d0">을지로4가</data>
+  <data key="d1">2</data>
+  <data key="d2">을지로4가</data>
+  <data key="d3">37.566611</data>
+  <data key="d4">126.998122</data>
+</node>
+<node id="동대문역사문화공원_2">
+  <data key="d0">동대문역사문화공원</data>
+  <data key="d1">2</data>
+  <data key="d2">동대문역사문화공원</data>
+  <data key="d3">37.565597</data>
+  <data key="d4">127.009113</data>
+</node>
+<node id="신당_2">
+  <data key="d0">신당</data>
+  <data key="d1">2</data>
+  <data key="d2">신당</data>
+  <data key="d3">37.565681</data>
+  <data key="d4">127.019488</data>
+</node>
+<node id="상왕십리_2">
+  <data key="d0">상왕십리</data>
+  <data key="d1">2</data>
+  <data key="d2">상왕십리</data>
+  <data key="d3">37.564504</data>
+  <data key="d4">127.028872</data>
+</node>
+<node id="왕십리_2">
+  <data key="d0">왕십리</data>
+  <data key="d1">2</data>
+  <data key="d2">왕십리</data>
+  <data key="d3">37.561159</data>
+  <data key="d4">127.035505</data>
+</node>
+<node id="한양대_2">
+  <data key="d0">한양대</data>
+  <data key="d1">2</data>
+  <data key="d2">한양대</data>
+  <data key="d3">37.55658</data>
+  <data key="d4">127.043504</data>
+</node>
+<node id="뚝섬_2">
+  <data key="d0">뚝섬</data>
+  <data key="d1">2</data>
+  <data key="d2">뚝섬</data>
+  <data key="d3">37.54718</data>
+  <data key="d4">127.047413</data>
+</node>
+<node id="성수_2">
+  <data key="d0">성수</data>
+  <data key="d1">2</data>
+  <data key="d2">성수</data>
+  <data key="d3">37.544628</data>
+  <data key="d4">127.055983</data>
+</node>
+<node id="건대입구_2">
+  <data key="d0">건대입구</data>
+  <data key="d1">2</data>
+  <data key="d2">건대입구</data>
+  <data key="d3">37.540408</data>
+  <data key="d4">127.069231</data>
+</node>
+<node id="구의_2">
+  <data key="d0">구의</data>
+  <data key="d1">2</data>
+  <data key="d2">구의</data>
+  <data key="d3">37.536857</data>
+  <data key="d4">127.085024</data>
+</node>
+<node id="강변_2">
+  <data key="d0">강변</data>
+  <data key="d1">2</data>
+  <data key="d2">강변</data>
+  <data key="d3">37.535161</data>
+  <data key="d4">127.094684</data>
+</node>
+<node id="잠실나루_2">
+  <data key="d0">잠실나루</data>
+  <data key="d1">2</data>
+  <data key="d2">잠실나루</data>
+  <data key="d3">37.520688</data>
+  <data key="d4">127.103836</data>
+</node>
+<node id="잠실_2">
+  <data key="d0">잠실</data>
+  <data key="d1">2</data>
+  <data key="d2">잠실</data>
+  <data key="d3">37.513305</data>
+  <data key="d4">127.100129</data>
+</node>
+<node id="잠실새내_2">
+  <data key="d0">잠실새내</data>
+  <data key="d1">2</data>
+  <data key="d2">잠실새내</data>
+  <data key="d3">37.520731</data>
+  <data key="d4">127.103738</data>
+</node>
+<node id="종합운동장_2">
+  <data key="d0">종합운동장</data>
+  <data key="d1">2</data>
+  <data key="d2">종합운동장</data>
+  <data key="d3">37.511008</data>
+  <data key="d4">127.073641</data>
+</node>
+<node id="삼성_2">
+  <data key="d0">삼성</data>
+  <data key="d1">2</data>
+  <data key="d2">삼성</data>
+  <data key="d3">37.508827</data>
+  <data key="d4">127.063203</data>
+</node>
+<node id="선릉_2">
+  <data key="d0">선릉</data>
+  <data key="d1">2</data>
+  <data key="d2">선릉</data>
+  <data key="d3">37.504257</data>
+  <data key="d4">127.048174</data>
+</node>
+<node id="역삼_2">
+  <data key="d0">역삼</data>
+  <data key="d1">2</data>
+  <data key="d2">역삼</data>
+  <data key="d3">37.500658</data>
+  <data key="d4">127.03643</data>
+</node>
+<node id="강남_2">
+  <data key="d0">강남</data>
+  <data key="d1">2</data>
+  <data key="d2">강남</data>
+  <data key="d3">37.497958</data>
+  <data key="d4">127.027539</data>
+</node>
+<node id="교대_2">
+  <data key="d0">교대</data>
+  <data key="d1">2</data>
+  <data key="d2">교대</data>
+  <data key="d3">37.493957</data>
+  <data key="d4">127.014631</data>
+</node>
+<node id="서초_2">
+  <data key="d0">서초</data>
+  <data key="d1">2</data>
+  <data key="d2">서초</data>
+  <data key="d3">37.49191</data>
+  <data key="d4">127.007945</data>
+</node>
+<node id="방배_2">
+  <data key="d0">방배</data>
+  <data key="d1">2</data>
+  <data key="d2">방배</data>
+  <data key="d3">37.481469</data>
+  <data key="d4">126.997627</data>
+</node>
+<node id="사당_2">
+  <data key="d0">사당</data>
+  <data key="d1">2</data>
+  <data key="d2">사당</data>
+  <data key="d3">37.476536</data>
+  <data key="d4">126.981631</data>
+</node>
+<node id="낙성대_2">
+  <data key="d0">낙성대</data>
+  <data key="d1">2</data>
+  <data key="d2">낙성대</data>
+  <data key="d3">37.47693</data>
+  <data key="d4">126.963783</data>
+</node>
+<node id="서울대입구_2">
+  <data key="d0">서울대입구</data>
+  <data key="d1">2</data>
+  <data key="d2">서울대입구</data>
+  <data key="d3">37.481233</data>
+  <data key="d4">126.952745</data>
+</node>
+<node id="봉천_2">
+  <data key="d0">봉천</data>
+  <data key="d1">2</data>
+  <data key="d2">봉천</data>
+  <data key="d3">37.482416</data>
+  <data key="d4">126.941896</data>
+</node>
+<node id="신림_2">
+  <data key="d0">신림</data>
+  <data key="d1">2</data>
+  <data key="d2">신림</data>
+  <data key="d3">37.484216</data>
+  <data key="d4">126.929573</data>
+</node>
+<node id="신대방_2">
+  <data key="d0">신대방</data>
+  <data key="d1">2</data>
+  <data key="d2">신대방</data>
+  <data key="d3">37.487534</data>
+  <data key="d4">126.913279</data>
+</node>
+<node id="구로디지털단지_2">
+  <data key="d0">구로디지털단지</data>
+  <data key="d1">2</data>
+  <data key="d2">구로디지털단지</data>
+  <data key="d3">37.485005</data>
+  <data key="d4">126.902626</data>
+</node>
+<node id="대림_2">
+  <data key="d0">대림</data>
+  <data key="d1">2</data>
+  <data key="d2">대림</data>
+  <data key="d3">37.492426</data>
+  <data key="d4">126.895293</data>
+</node>
+<node id="신도림_2">
+  <data key="d0">신도림</data>
+  <data key="d1">2</data>
+  <data key="d2">신도림</data>
+  <data key="d3">37.508815</data>
+  <data key="d4">126.891222</data>
+</node>
+<node id="문래_2">
+  <data key="d0">문래</data>
+  <data key="d1">2</data>
+  <data key="d2">문래</data>
+  <data key="d3">37.517993</data>
+  <data key="d4">126.894766</data>
+</node>
+<node id="영등포구청_2">
+  <data key="d0">영등포구청</data>
+  <data key="d1">2</data>
+  <data key="d2">영등포구청</data>
+  <data key="d3">37.525766</data>
+  <data key="d4">126.896627</data>
+</node>
+<node id="당산_2">
+  <data key="d0">당산</data>
+  <data key="d1">2</data>
+  <data key="d2">당산</data>
+  <data key="d3">37.533877</data>
+  <data key="d4">126.902011</data>
+</node>
+<node id="합정_2">
+  <data key="d0">합정</data>
+  <data key="d1">2</data>
+  <data key="d2">합정</data>
+  <data key="d3">37.550025</data>
+  <data key="d4">126.914557</data>
+</node>
+<node id="홍대입구_2">
+  <data key="d0">홍대입구</data>
+  <data key="d1">2</data>
+  <data key="d2">홍대입구</data>
+  <data key="d3">37.556748</data>
+  <data key="d4">126.923643</data>
+</node>
+<node id="신촌_2">
+  <data key="d0">신촌</data>
+  <data key="d1">2</data>
+  <data key="d2">신촌</data>
+  <data key="d3">37.555153</data>
+  <data key="d4">126.93689</data>
+</node>
+<node id="이대_2">
+  <data key="d0">이대</data>
+  <data key="d1">2</data>
+  <data key="d2">이대</data>
+  <data key="d3">37.556734</data>
+  <data key="d4">126.945897</data>
+</node>
+<node id="아현_2">
+  <data key="d0">아현</data>
+  <data key="d1">2</data>
+  <data key="d2">아현</data>
+  <data key="d3">37.557407</data>
+  <data key="d4">126.956079</data>
+</node>
+<node id="충정로_2">
+  <data key="d0">충정로</data>
+  <data key="d1">2</data>
+  <data key="d2">충정로</data>
+  <data key="d3">37.559742</data>
+  <data key="d4">126.964455</data>
+</node>
+<node id="용답_2">
+  <data key="d0">용답</data>
+  <data key="d1">2</data>
+  <data key="d2">용답</data>
+  <data key="d3">37.566412</data>
+  <data key="d4">126.977863</data>
+</node>
+<node id="신답_2">
+  <data key="d0">신답</data>
+  <data key="d1">2</data>
+  <data key="d2">신답</data>
+  <data key="d3">37.56147</data>
+  <data key="d4">127.056348</data>
+</node>
+<node id="용두_2">
+  <data key="d0">용두</data>
+  <data key="d1">2</data>
+  <data key="d2">용두</data>
+  <data key="d3">37.574012</data>
+  <data key="d4">127.03811</data>
+</node>
+<node id="신설동_2">
+  <data key="d0">신설동</data>
+  <data key="d1">2</data>
+  <data key="d2">신설동</data>
+  <data key="d3">37.574653</data>
+  <data key="d4">127.025158</data>
+</node>
+<node id="도림천_2">
+  <data key="d0">도림천</data>
+  <data key="d1">2</data>
+  <data key="d2">도림천</data>
+  <data key="d3">37.514759</data>
+  <data key="d4">126.882586</data>
+</node>
+<node id="양천구청_2">
+  <data key="d0">양천구청</data>
+  <data key="d1">2</data>
+  <data key="d2">양천구청</data>
+  <data key="d3">37.512194</data>
+  <data key="d4">126.865193</data>
+</node>
+<node id="신정네거리_2">
+  <data key="d0">신정네거리</data>
+  <data key="d1">2</data>
+  <data key="d2">신정네거리</data>
+  <data key="d3">37.520218</data>
+  <data key="d4">126.852849</data>
+</node>
+<node id="까치산_2">
+  <data key="d0">까치산</data>
+  <data key="d1">2</data>
+  <data key="d2">까치산</data>
+  <data key="d3">37.53181</data>
+  <data key="d4">126.846706</data>
+</node>
+<node id="지축_3">
+  <data key="d0">지축</data>
+  <data key="d1">3</data>
+  <data key="d2">지축</data>
+  <data key="d3">37.648281</data>
+  <data key="d4">126.912551</data>
+</node>
+<node id="구파발_3">
+  <data key="d0">구파발</data>
+  <data key="d1">3</data>
+  <data key="d2">구파발</data>
+  <data key="d3">37.636612</data>
+  <data key="d4">126.918827</data>
+</node>
+<node id="연신내_3">
+  <data key="d0">연신내</data>
+  <data key="d1">3</data>
+  <data key="d2">연신내</data>
+  <data key="d3">37.618855</data>
+  <data key="d4">126.920859</data>
+</node>
+<node id="불광_3">
+  <data key="d0">불광</data>
+  <data key="d1">3</data>
+  <data key="d2">불광</data>
+  <data key="d3">37.610554</data>
+  <data key="d4">126.929843</data>
+</node>
+<node id="녹번_3">
+  <data key="d0">녹번</data>
+  <data key="d1">3</data>
+  <data key="d2">녹번</data>
+  <data key="d3">37.600882</data>
+  <data key="d4">126.935758</data>
+</node>
+<node id="홍제_3">
+  <data key="d0">홍제</data>
+  <data key="d1">3</data>
+  <data key="d2">홍제</data>
+  <data key="d3">37.588851</data>
+  <data key="d4">126.944092</data>
+</node>
+<node id="무악재_3">
+  <data key="d0">무악재</data>
+  <data key="d1">3</data>
+  <data key="d2">무악재</data>
+  <data key="d3">37.582658</data>
+  <data key="d4">126.950131</data>
+</node>
+<node id="독립문_3">
+  <data key="d0">독립문</data>
+  <data key="d1">3</data>
+  <data key="d2">독립문</data>
+  <data key="d3">37.574534</data>
+  <data key="d4">126.957902</data>
+</node>
+<node id="경복궁_3">
+  <data key="d0">경복궁</data>
+  <data key="d1">3</data>
+  <data key="d2">경복궁</data>
+  <data key="d3">37.575844</data>
+  <data key="d4">126.973576</data>
+</node>
+<node id="안국_3">
+  <data key="d0">안국</data>
+  <data key="d1">3</data>
+  <data key="d2">안국</data>
+  <data key="d3">37.576562</data>
+  <data key="d4">126.98547</data>
+</node>
+<node id="종로3가_3">
+  <data key="d0">종로3가</data>
+  <data key="d1">3</data>
+  <data key="d2">종로3가</data>
+  <data key="d3">37.571537</data>
+  <data key="d4">126.991237</data>
+</node>
+<node id="을지로3가_3">
+  <data key="d0">을지로3가</data>
+  <data key="d1">3</data>
+  <data key="d2">을지로3가</data>
+  <data key="d3">37.566299</data>
+  <data key="d4">126.992616</data>
+</node>
+<node id="충무로_3">
+  <data key="d0">충무로</data>
+  <data key="d1">3</data>
+  <data key="d2">충무로</data>
+  <data key="d3">37.561302</data>
+  <data key="d4">126.995473</data>
+</node>
+<node id="동대입구_3">
+  <data key="d0">동대입구</data>
+  <data key="d1">3</data>
+  <data key="d2">동대입구</data>
+  <data key="d3">37.55816</data>
+  <data key="d4">127.005273</data>
+</node>
+<node id="약수_3">
+  <data key="d0">약수</data>
+  <data key="d1">3</data>
+  <data key="d2">약수</data>
+  <data key="d3">37.554674</data>
+  <data key="d4">127.010628</data>
+</node>
+<node id="금호_3">
+  <data key="d0">금호</data>
+  <data key="d1">3</data>
+  <data key="d2">금호</data>
+  <data key="d3">37.548269</data>
+  <data key="d4">127.015785</data>
+</node>
+<node id="옥수_3">
+  <data key="d0">옥수</data>
+  <data key="d1">3</data>
+  <data key="d2">옥수</data>
+  <data key="d3">37.541653</data>
+  <data key="d4">127.017303</data>
+</node>
+<node id="압구정_3">
+  <data key="d0">압구정</data>
+  <data key="d1">3</data>
+  <data key="d2">압구정</data>
+  <data key="d3">37.526169</data>
+  <data key="d4">127.028502</data>
+</node>
+<node id="신사_3">
+  <data key="d0">신사</data>
+  <data key="d1">3</data>
+  <data key="d2">신사</data>
+  <data key="d3">37.516438</data>
+  <data key="d4">127.020247</data>
+</node>
+<node id="잠원_3">
+  <data key="d0">잠원</data>
+  <data key="d1">3</data>
+  <data key="d2">잠원</data>
+  <data key="d3">37.512989</data>
+  <data key="d4">127.011613</data>
+</node>
+<node id="고속터미널_3">
+  <data key="d0">고속터미널</data>
+  <data key="d1">3</data>
+  <data key="d2">고속터미널</data>
+  <data key="d3">37.504953</data>
+  <data key="d4">127.004916</data>
+</node>
+<node id="교대_3">
+  <data key="d0">교대</data>
+  <data key="d1">3</data>
+  <data key="d2">교대</data>
+  <data key="d3">37.49306</data>
+  <data key="d4">127.013796</data>
+</node>
+<node id="남부터미널_3">
+  <data key="d0">남부터미널</data>
+  <data key="d1">3</data>
+  <data key="d2">남부터미널</data>
+  <data key="d3">37.48494</data>
+  <data key="d4">127.016289</data>
+</node>
+<node id="양재_3">
+  <data key="d0">양재</data>
+  <data key="d1">3</data>
+  <data key="d2">양재</data>
+  <data key="d3">37.48466</data>
+  <data key="d4">127.03513</data>
+</node>
+<node id="매봉_3">
+  <data key="d0">매봉</data>
+  <data key="d1">3</data>
+  <data key="d2">매봉</data>
+  <data key="d3">37.487114</data>
+  <data key="d4">127.046907</data>
+</node>
+<node id="도곡_3">
+  <data key="d0">도곡</data>
+  <data key="d1">3</data>
+  <data key="d2">도곡</data>
+  <data key="d3">37.491129</data>
+  <data key="d4">127.055694</data>
+</node>
+<node id="대치_3">
+  <data key="d0">대치</data>
+  <data key="d1">3</data>
+  <data key="d2">대치</data>
+  <data key="d3">37.494601</data>
+  <data key="d4">127.063449</data>
+</node>
+<node id="학여울_3">
+  <data key="d0">학여울</data>
+  <data key="d1">3</data>
+  <data key="d2">학여울</data>
+  <data key="d3">37.496757</data>
+  <data key="d4">127.070541</data>
+</node>
+<node id="대청_3">
+  <data key="d0">대청</data>
+  <data key="d1">3</data>
+  <data key="d2">대청</data>
+  <data key="d3">37.493607</data>
+  <data key="d4">127.079526</data>
+</node>
+<node id="일원_3">
+  <data key="d0">일원</data>
+  <data key="d1">3</data>
+  <data key="d2">일원</data>
+  <data key="d3">37.48389</data>
+  <data key="d4">127.08416</data>
+</node>
+<node id="수서_3">
+  <data key="d0">수서</data>
+  <data key="d1">3</data>
+  <data key="d2">수서</data>
+  <data key="d3">37.487507</data>
+  <data key="d4">127.101324</data>
+</node>
+<node id="가락시장_3">
+  <data key="d0">가락시장</data>
+  <data key="d1">3</data>
+  <data key="d2">가락시장</data>
+  <data key="d3">37.492368</data>
+  <data key="d4">127.118101</data>
+</node>
+<node id="경찰병원_3">
+  <data key="d0">경찰병원</data>
+  <data key="d1">3</data>
+  <data key="d2">경찰병원</data>
+  <data key="d3">37.495754</data>
+  <data key="d4">127.124198</data>
+</node>
+<node id="오금_3">
+  <data key="d0">오금</data>
+  <data key="d1">3</data>
+  <data key="d2">오금</data>
+  <data key="d3">37.502288</data>
+  <data key="d4">127.128344</data>
+</node>
+<node id="당고개_4">
+  <data key="d0">당고개</data>
+  <data key="d1">4</data>
+  <data key="d2">당고개</data>
+  <data key="d3">37.66956</data>
+  <data key="d4">127.078404</data>
+</node>
+<node id="상계_4">
+  <data key="d0">상계</data>
+  <data key="d1">4</data>
+  <data key="d2">상계</data>
+  <data key="d3">37.660576</data>
+  <data key="d4">127.073199</data>
+</node>
+<node id="노원_4">
+  <data key="d0">노원</data>
+  <data key="d1">4</data>
+  <data key="d2">노원</data>
+  <data key="d3">37.656274</data>
+  <data key="d4">127.063183</data>
+</node>
+<node id="창동_4">
+  <data key="d0">창동</data>
+  <data key="d1">4</data>
+  <data key="d2">창동</data>
+  <data key="d3">37.652993</data>
+  <data key="d4">127.046746</data>
+</node>
+<node id="쌍문_4">
+  <data key="d0">쌍문</data>
+  <data key="d1">4</data>
+  <data key="d2">쌍문</data>
+  <data key="d3">37.648274</data>
+  <data key="d4">127.034381</data>
+</node>
+<node id="수유_4">
+  <data key="d0">수유</data>
+  <data key="d1">4</data>
+  <data key="d2">수유</data>
+  <data key="d3">37.637127</data>
+  <data key="d4">127.024731</data>
+</node>
+<node id="미아_4">
+  <data key="d0">미아</data>
+  <data key="d1">4</data>
+  <data key="d2">미아</data>
+  <data key="d3">37.626435</data>
+  <data key="d4">127.026151</data>
+</node>
+<node id="미아사거리_4">
+  <data key="d0">미아사거리</data>
+  <data key="d1">4</data>
+  <data key="d2">미아사거리</data>
+  <data key="d3">37.613276</data>
+  <data key="d4">127.030083</data>
+</node>
+<node id="길음_4">
+  <data key="d0">길음</data>
+  <data key="d1">4</data>
+  <data key="d2">길음</data>
+  <data key="d3">37.604087</data>
+  <data key="d4">127.025353</data>
+</node>
+<node id="성신여대입구_4">
+  <data key="d0">성신여대입구</data>
+  <data key="d1">4</data>
+  <data key="d2">성신여대입구</data>
+  <data key="d3">37.592782</data>
+  <data key="d4">127.017338</data>
+</node>
+<node id="한성대입구_4">
+  <data key="d0">한성대입구</data>
+  <data key="d1">4</data>
+  <data key="d2">한성대입구</data>
+  <data key="d3">37.58838</data>
+  <data key="d4">127.006751</data>
+</node>
+<node id="혜화_4">
+  <data key="d0">혜화</data>
+  <data key="d1">4</data>
+  <data key="d2">혜화</data>
+  <data key="d3">37.582116</data>
+  <data key="d4">127.001759</data>
+</node>
+<node id="동대문_4">
+  <data key="d0">동대문</data>
+  <data key="d1">4</data>
+  <data key="d2">동대문</data>
+  <data key="d3">37.5708397</data>
+  <data key="d4">127.009403</data>
+</node>
+<node id="동대문역사문화공원_4">
+  <data key="d0">동대문역사문화공원</data>
+  <data key="d1">4</data>
+  <data key="d2">동대문역사문화공원</data>
+  <data key="d3">37.565083</data>
+  <data key="d4">127.007645</data>
+</node>
+<node id="충무로_4">
+  <data key="d0">충무로</data>
+  <data key="d1">4</data>
+  <data key="d2">충무로</data>
+  <data key="d3">37.561302</data>
+  <data key="d4">126.995473</data>
+</node>
+<node id="명동_4">
+  <data key="d0">명동</data>
+  <data key="d1">4</data>
+  <data key="d2">명동</data>
+  <data key="d3">37.561055</data>
+  <data key="d4">126.988271</data>
+</node>
+<node id="회현_4">
+  <data key="d0">회현</data>
+  <data key="d1">4</data>
+  <data key="d2">회현</data>
+  <data key="d3">37.559698</data>
+  <data key="d4">126.979565</data>
+</node>
+<node id="서울_4">
+  <data key="d0">서울</data>
+  <data key="d1">4</data>
+  <data key="d2">서울</data>
+  <data key="d3">37.553172</data>
+  <data key="d4">126.972836</data>
+</node>
+<node id="숙대입구_4">
+  <data key="d0">숙대입구</data>
+  <data key="d1">4</data>
+  <data key="d2">숙대입구</data>
+  <data key="d3">37.545124</data>
+  <data key="d4">126.971952</data>
+</node>
+<node id="삼각지_4">
+  <data key="d0">삼각지</data>
+  <data key="d1">4</data>
+  <data key="d2">삼각지</data>
+  <data key="d3">37.535057</data>
+  <data key="d4">126.973354</data>
+</node>
+<node id="신용산_4">
+  <data key="d0">신용산</data>
+  <data key="d1">4</data>
+  <data key="d2">신용산</data>
+  <data key="d3">37.52919</data>
+  <data key="d4">126.96858</data>
+</node>
+<node id="이촌_4">
+  <data key="d0">이촌</data>
+  <data key="d1">4</data>
+  <data key="d2">이촌</data>
+  <data key="d3">37.522525</data>
+  <data key="d4">126.97335</data>
+</node>
+<node id="동작_4">
+  <data key="d0">동작</data>
+  <data key="d1">4</data>
+  <data key="d2">동작</data>
+  <data key="d3">37.503567</data>
+  <data key="d4">126.980171</data>
+</node>
+<node id="이수_4">
+  <data key="d0">이수</data>
+  <data key="d1">4</data>
+  <data key="d2">이수</data>
+  <data key="d3">37.487521</data>
+  <data key="d4">126.982309</data>
+</node>
+<node id="사당_4">
+  <data key="d0">사당</data>
+  <data key="d1">4</data>
+  <data key="d2">사당</data>
+  <data key="d3">37.476563</data>
+  <data key="d4">126.981746</data>
+</node>
+<node id="남태령_4">
+  <data key="d0">남태령</data>
+  <data key="d1">4</data>
+  <data key="d2">남태령</data>
+  <data key="d3">37.464339</data>
+  <data key="d4">126.989081</data>
+</node>
+<node id="방화_5">
+  <data key="d0">방화</data>
+  <data key="d1">5</data>
+  <data key="d2">방화</data>
+  <data key="d3">37.577669</data>
+  <data key="d4">126.812822</data>
+</node>
+<node id="개화산_5">
+  <data key="d0">개화산</data>
+  <data key="d1">5</data>
+  <data key="d2">개화산</data>
+  <data key="d3">37.572458</data>
+  <data key="d4">126.806838</data>
+</node>
+<node id="김포공항_5">
+  <data key="d0">김포공항</data>
+  <data key="d1">5</data>
+  <data key="d2">김포공항</data>
+  <data key="d3">37.56217</data>
+  <data key="d4">126.801273</data>
+</node>
+<node id="송정_5">
+  <data key="d0">송정</data>
+  <data key="d1">5</data>
+  <data key="d2">송정</data>
+  <data key="d3">37.561411</data>
+  <data key="d4">126.812052</data>
+</node>
+<node id="마곡_5">
+  <data key="d0">마곡</data>
+  <data key="d1">5</data>
+  <data key="d2">마곡</data>
+  <data key="d3">37.562182</data>
+  <data key="d4">126.82693</data>
+</node>
+<node id="발산_5">
+  <data key="d0">발산</data>
+  <data key="d1">5</data>
+  <data key="d2">발산</data>
+  <data key="d3">37.562182</data>
+  <data key="d4">126.82693</data>
+</node>
+<node id="우장산_5">
+  <data key="d0">우장산</data>
+  <data key="d1">5</data>
+  <data key="d2">우장산</data>
+  <data key="d3">37.548864</data>
+  <data key="d4">126.83633</data>
+</node>
+<node id="화곡_5">
+  <data key="d0">화곡</data>
+  <data key="d1">5</data>
+  <data key="d2">화곡</data>
+  <data key="d3">37.541585</data>
+  <data key="d4">126.840436</data>
+</node>
+<node id="까치산_5">
+  <data key="d0">까치산</data>
+  <data key="d1">5</data>
+  <data key="d2">까치산</data>
+  <data key="d3">37.53181</data>
+  <data key="d4">126.846706</data>
+</node>
+<node id="신정_5">
+  <data key="d0">신정</data>
+  <data key="d1">5</data>
+  <data key="d2">신정</data>
+  <data key="d3">37.525001</data>
+  <data key="d4">126.856176</data>
+</node>
+<node id="목동_5">
+  <data key="d0">목동</data>
+  <data key="d1">5</data>
+  <data key="d2">목동</data>
+  <data key="d3">37.526088</data>
+  <data key="d4">126.864296</data>
+</node>
+<node id="오목교_5">
+  <data key="d0">오목교</data>
+  <data key="d1">5</data>
+  <data key="d2">오목교</data>
+  <data key="d3">37.524557</data>
+  <data key="d4">126.875049</data>
+</node>
+<node id="양평_5">
+  <data key="d0">양평</data>
+  <data key="d1">5</data>
+  <data key="d2">양평</data>
+  <data key="d3">37.525614</data>
+  <data key="d4">126.886177</data>
+</node>
+<node id="영등포구청_5">
+  <data key="d0">영등포구청</data>
+  <data key="d1">5</data>
+  <data key="d2">영등포구청</data>
+  <data key="d3">37.524209</data>
+  <data key="d4">126.895022</data>
+</node>
+<node id="영등포시장_5">
+  <data key="d0">영등포시장</data>
+  <data key="d1">5</data>
+  <data key="d2">영등포시장</data>
+  <data key="d3">37.52276</data>
+  <data key="d4">126.905143</data>
+</node>
+<node id="신길_5">
+  <data key="d0">신길</data>
+  <data key="d1">5</data>
+  <data key="d2">신길</data>
+  <data key="d3">37.51763</data>
+  <data key="d4">126.914886</data>
+</node>
+<node id="여의도_5">
+  <data key="d0">여의도</data>
+  <data key="d1">5</data>
+  <data key="d2">여의도</data>
+  <data key="d3">37.521578</data>
+  <data key="d4">126.924318</data>
+</node>
+<node id="여의나루_5">
+  <data key="d0">여의나루</data>
+  <data key="d1">5</data>
+  <data key="d2">여의나루</data>
+  <data key="d3">37.527145</data>
+  <data key="d4">126.932807</data>
+</node>
+<node id="마포_5">
+  <data key="d0">마포</data>
+  <data key="d1">5</data>
+  <data key="d2">마포</data>
+  <data key="d3">37.539718</data>
+  <data key="d4">126.946043</data>
+</node>
+<node id="공덕_5">
+  <data key="d0">공덕</data>
+  <data key="d1">5</data>
+  <data key="d2">공덕</data>
+  <data key="d3">37.544005</data>
+  <data key="d4">126.951058</data>
+</node>
+<node id="애오개_5">
+  <data key="d0">애오개</data>
+  <data key="d1">5</data>
+  <data key="d2">애오개</data>
+  <data key="d3">37.553592</data>
+  <data key="d4">126.956733</data>
+</node>
+<node id="충정로_5">
+  <data key="d0">충정로</data>
+  <data key="d1">5</data>
+  <data key="d2">충정로</data>
+  <data key="d3">37.560061</data>
+  <data key="d4">126.962783</data>
+</node>
+<node id="서대문_5">
+  <data key="d0">서대문</data>
+  <data key="d1">5</data>
+  <data key="d2">서대문</data>
+  <data key="d3">37.565812</data>
+  <data key="d4">126.966639</data>
+</node>
+<node id="광화문_5">
+  <data key="d0">광화문</data>
+  <data key="d1">5</data>
+  <data key="d2">광화문</data>
+  <data key="d3">37.570545</data>
+  <data key="d4">126.976568</data>
+</node>
+<node id="종로3가_5">
+  <data key="d0">종로3가</data>
+  <data key="d1">5</data>
+  <data key="d2">종로3가</data>
+  <data key="d3">37.572546</data>
+  <data key="d4">126.990447</data>
+</node>
+<node id="을지로4가_5">
+  <data key="d0">을지로4가</data>
+  <data key="d1">5</data>
+  <data key="d2">을지로4가</data>
+  <data key="d3">37.56658</data>
+  <data key="d4">126.998127</data>
+</node>
+<node id="동대문역사문화공원_5">
+  <data key="d0">동대문역사문화공원</data>
+  <data key="d1">5</data>
+  <data key="d2">동대문역사문화공원</data>
+  <data key="d3">37.564682</data>
+  <data key="d4">127.00533</data>
+</node>
+<node id="청구_5">
+  <data key="d0">청구</data>
+  <data key="d1">5</data>
+  <data key="d2">청구</data>
+  <data key="d3">37.560237</data>
+  <data key="d4">127.01379</data>
+</node>
+<node id="신금호_5">
+  <data key="d0">신금호</data>
+  <data key="d1">5</data>
+  <data key="d2">신금호</data>
+  <data key="d3">37.554504</data>
+  <data key="d4">127.020403</data>
+</node>
+<node id="행당_5">
+  <data key="d0">행당</data>
+  <data key="d1">5</data>
+  <data key="d2">행당</data>
+  <data key="d3">37.557297</data>
+  <data key="d4">127.029482</data>
+</node>
+<node id="왕십리_5">
+  <data key="d0">왕십리</data>
+  <data key="d1">5</data>
+  <data key="d2">왕십리</data>
+  <data key="d3">37.56197</data>
+  <data key="d4">127.037264</data>
+</node>
+<node id="마장_5">
+  <data key="d0">마장</data>
+  <data key="d1">5</data>
+  <data key="d2">마장</data>
+  <data key="d3">37.566066</data>
+  <data key="d4">127.042921</data>
+</node>
+<node id="답십리_5">
+  <data key="d0">답십리</data>
+  <data key="d1">5</data>
+  <data key="d2">답십리</data>
+  <data key="d3">37.566833</data>
+  <data key="d4">127.05266</data>
+</node>
+<node id="장한평_5">
+  <data key="d0">장한평</data>
+  <data key="d1">5</data>
+  <data key="d2">장한평</data>
+  <data key="d3">37.561438</data>
+  <data key="d4">127.064601</data>
+</node>
+<node id="군자_5">
+  <data key="d0">군자</data>
+  <data key="d1">5</data>
+  <data key="d2">군자</data>
+  <data key="d3">37.557102</data>
+  <data key="d4">127.079559</data>
+</node>
+<node id="아차산_5">
+  <data key="d0">아차산</data>
+  <data key="d1">5</data>
+  <data key="d2">아차산</data>
+  <data key="d3">37.552005</data>
+  <data key="d4">127.089609</data>
+</node>
+<node id="광나루_5">
+  <data key="d0">광나루</data>
+  <data key="d1">5</data>
+  <data key="d2">광나루</data>
+  <data key="d3">37.545301</data>
+  <data key="d4">127.103478</data>
+</node>
+<node id="천호_5">
+  <data key="d0">천호</data>
+  <data key="d1">5</data>
+  <data key="d2">천호</data>
+  <data key="d3">37.538566</data>
+  <data key="d4">127.123539</data>
+</node>
+<node id="강동_5">
+  <data key="d0">강동</data>
+  <data key="d1">5</data>
+  <data key="d2">강동</data>
+  <data key="d3">37.53581</data>
+  <data key="d4">127.13249</data>
+</node>
+<node id="길동_5">
+  <data key="d0">길동</data>
+  <data key="d1">5</data>
+  <data key="d2">길동</data>
+  <data key="d3">37.538022</data>
+  <data key="d4">127.140085</data>
+</node>
+<node id="굽은다리_5">
+  <data key="d0">굽은다리</data>
+  <data key="d1">5</data>
+  <data key="d2">굽은다리</data>
+  <data key="d3">37.545442</data>
+  <data key="d4">127.142844</data>
+</node>
+<node id="명일_5">
+  <data key="d0">명일</data>
+  <data key="d1">5</data>
+  <data key="d2">명일</data>
+  <data key="d3">37.551317</data>
+  <data key="d4">127.144002</data>
+</node>
+<node id="고덕_5">
+  <data key="d0">고덕</data>
+  <data key="d1">5</data>
+  <data key="d2">고덕</data>
+  <data key="d3">37.555002</data>
+  <data key="d4">127.154214</data>
+</node>
+<node id="상일동_5">
+  <data key="d0">상일동</data>
+  <data key="d1">5</data>
+  <data key="d2">상일동</data>
+  <data key="d3">37.556714</data>
+  <data key="d4">127.166381</data>
+</node>
+<node id="강일_5">
+  <data key="d0">강일</data>
+  <data key="d1">5</data>
+  <data key="d2">강일</data>
+  <data key="d3">37.557521</data>
+  <data key="d4">127.176018</data>
+</node>
+<node id="미사_5">
+  <data key="d0">미사</data>
+  <data key="d1">5</data>
+  <data key="d2">미사</data>
+  <data key="d3">37.56329</data>
+  <data key="d4">127.192954</data>
+</node>
+<node id="하남풍산_5">
+  <data key="d0">하남풍산</data>
+  <data key="d1">5</data>
+  <data key="d2">하남풍산</data>
+  <data key="d3">37.552201</data>
+  <data key="d4">127.203897</data>
+</node>
+<node id="하남시청_5">
+  <data key="d0">하남시청</data>
+  <data key="d1">5</data>
+  <data key="d2">하남시청</data>
+  <data key="d3">37.541723</data>
+  <data key="d4">127.206901</data>
+</node>
+<node id="하남검단산_5">
+  <data key="d0">하남검단산</data>
+  <data key="d1">5</data>
+  <data key="d2">하남검단산</data>
+  <data key="d3">37.539729</data>
+  <data key="d4">127.223427</data>
+</node>
+<node id="둔촌동_5">
+  <data key="d0">둔촌동</data>
+  <data key="d1">5</data>
+  <data key="d2">둔촌동</data>
+  <data key="d3">37.527787</data>
+  <data key="d4">127.136219</data>
+</node>
+<node id="올림픽공원_5">
+  <data key="d0">올림픽공원</data>
+  <data key="d1">5</data>
+  <data key="d2">올림픽공원</data>
+  <data key="d3">37.516217</data>
+  <data key="d4">127.130957</data>
+</node>
+<node id="방이_5">
+  <data key="d0">방이</data>
+  <data key="d1">5</data>
+  <data key="d2">방이</data>
+  <data key="d3">37.508752</data>
+  <data key="d4">127.126054</data>
+</node>
+<node id="오금_5">
+  <data key="d0">오금</data>
+  <data key="d1">5</data>
+  <data key="d2">오금</data>
+  <data key="d3">37.502228</data>
+  <data key="d4">127.127701</data>
+</node>
+<node id="개롱_5">
+  <data key="d0">개롱</data>
+  <data key="d1">5</data>
+  <data key="d2">개롱</data>
+  <data key="d3">37.498097</data>
+  <data key="d4">127.134817</data>
+</node>
+<node id="거여_5">
+  <data key="d0">거여</data>
+  <data key="d1">5</data>
+  <data key="d2">거여</data>
+  <data key="d3">37.493208</data>
+  <data key="d4">127.143983</data>
+</node>
+<node id="마천_5">
+  <data key="d0">마천</data>
+  <data key="d1">5</data>
+  <data key="d2">마천</data>
+  <data key="d3">37.494972</data>
+  <data key="d4">127.152784</data>
+</node>
+<node id="응암_6">
+  <data key="d0">응암</data>
+  <data key="d1">6</data>
+  <data key="d2">응암</data>
+  <data key="d3">37.59859</data>
+  <data key="d4">126.915583</data>
+</node>
+<node id="역촌_6">
+  <data key="d0">역촌</data>
+  <data key="d1">6</data>
+  <data key="d2">역촌</data>
+  <data key="d3">37.60605</data>
+  <data key="d4">126.922764</data>
+</node>
+<node id="불광_6">
+  <data key="d0">불광</data>
+  <data key="d1">6</data>
+  <data key="d2">불광</data>
+  <data key="d3">37.610919</data>
+  <data key="d4">126.929504</data>
+</node>
+<node id="독바위_6">
+  <data key="d0">독바위</data>
+  <data key="d1">6</data>
+  <data key="d2">독바위</data>
+  <data key="d3">37.618413</data>
+  <data key="d4">126.933035</data>
+</node>
+<node id="연신내_6">
+  <data key="d0">연신내</data>
+  <data key="d1">6</data>
+  <data key="d2">연신내</data>
+  <data key="d3">37.618596</data>
+  <data key="d4">126.920519</data>
+</node>
+<node id="구산_6">
+  <data key="d0">구산</data>
+  <data key="d1">6</data>
+  <data key="d2">구산</data>
+  <data key="d3">37.611223</data>
+  <data key="d4">126.917246</data>
+</node>
+<node id="새절_6">
+  <data key="d0">새절</data>
+  <data key="d1">6</data>
+  <data key="d2">새절</data>
+  <data key="d3">37.591148</data>
+  <data key="d4">126.913613</data>
+</node>
+<node id="증산_6">
+  <data key="d0">증산</data>
+  <data key="d1">6</data>
+  <data key="d2">증산</data>
+  <data key="d3">37.583989</data>
+  <data key="d4">126.909785</data>
+</node>
+<node id="디지털미디어시티_6">
+  <data key="d0">디지털미디어시티</data>
+  <data key="d1">6</data>
+  <data key="d2">디지털미디어시티</data>
+  <data key="d3">37.577005</data>
+  <data key="d4">126.898643</data>
+</node>
+<node id="월드컵경기장_6">
+  <data key="d0">월드컵경기장</data>
+  <data key="d1">6</data>
+  <data key="d2">월드컵경기장</data>
+  <data key="d3">37.569439</data>
+  <data key="d4">126.899077</data>
+</node>
+<node id="마포구청_6">
+  <data key="d0">마포구청</data>
+  <data key="d1">6</data>
+  <data key="d2">마포구청</data>
+  <data key="d3">37.563535</data>
+  <data key="d4">126.903326</data>
+</node>
+<node id="망원_6">
+  <data key="d0">망원</data>
+  <data key="d1">6</data>
+  <data key="d2">망원</data>
+  <data key="d3">37.556031</data>
+  <data key="d4">126.910129</data>
+</node>
+<node id="합정_6">
+  <data key="d0">합정</data>
+  <data key="d1">6</data>
+  <data key="d2">합정</data>
+  <data key="d3">37.549033</data>
+  <data key="d4">126.913546</data>
+</node>
+<node id="상수_6">
+  <data key="d0">상수</data>
+  <data key="d1">6</data>
+  <data key="d2">상수</data>
+  <data key="d3">37.547704</data>
+  <data key="d4">126.92292</data>
+</node>
+<node id="광흥창_6">
+  <data key="d0">광흥창</data>
+  <data key="d1">6</data>
+  <data key="d2">광흥창</data>
+  <data key="d3">37.547464</data>
+  <data key="d4">126.931971</data>
+</node>
+<node id="대흥_6">
+  <data key="d0">대흥</data>
+  <data key="d1">6</data>
+  <data key="d2">대흥</data>
+  <data key="d3">37.547732</data>
+  <data key="d4">126.942214</data>
+</node>
+<node id="공덕_6">
+  <data key="d0">공덕</data>
+  <data key="d1">6</data>
+  <data key="d2">공덕</data>
+  <data key="d3">37.543592</data>
+  <data key="d4">126.951664</data>
+</node>
+<node id="효창공원앞_6">
+  <data key="d0">효창공원앞</data>
+  <data key="d1">6</data>
+  <data key="d2">효창공원앞</data>
+  <data key="d3">37.539279</data>
+  <data key="d4">126.961348</data>
+</node>
+<node id="삼각지_6">
+  <data key="d0">삼각지</data>
+  <data key="d1">6</data>
+  <data key="d2">삼각지</data>
+  <data key="d3">37.535563</data>
+  <data key="d4">126.973996</data>
+</node>
+<node id="녹사평_6">
+  <data key="d0">녹사평</data>
+  <data key="d1">6</data>
+  <data key="d2">녹사평</data>
+  <data key="d3">37.53469</data>
+  <data key="d4">126.98665</data>
+</node>
+<node id="이태원_6">
+  <data key="d0">이태원</data>
+  <data key="d1">6</data>
+  <data key="d2">이태원</data>
+  <data key="d3">37.534485</data>
+  <data key="d4">126.994369</data>
+</node>
+<node id="한강진_6">
+  <data key="d0">한강진</data>
+  <data key="d1">6</data>
+  <data key="d2">한강진</data>
+  <data key="d3">37.53956</data>
+  <data key="d4">127.001729</data>
+</node>
+<node id="버티고개_6">
+  <data key="d0">버티고개</data>
+  <data key="d1">6</data>
+  <data key="d2">버티고개</data>
+  <data key="d3">37.547933</data>
+  <data key="d4">127.006948</data>
+</node>
+<node id="약수_6">
+  <data key="d0">약수</data>
+  <data key="d1">6</data>
+  <data key="d2">약수</data>
+  <data key="d3">37.554087</data>
+  <data key="d4">127.010237</data>
+</node>
+<node id="청구_6">
+  <data key="d0">청구</data>
+  <data key="d1">6</data>
+  <data key="d2">청구</data>
+  <data key="d3">37.560221</data>
+  <data key="d4">127.013776</data>
+</node>
+<node id="신당_6">
+  <data key="d0">신당</data>
+  <data key="d1">6</data>
+  <data key="d2">신당</data>
+  <data key="d3">37.566174</data>
+  <data key="d4">127.016158</data>
+</node>
+<node id="동묘앞_6">
+  <data key="d0">동묘앞</data>
+  <data key="d1">6</data>
+  <data key="d2">동묘앞</data>
+  <data key="d3">37.572275</data>
+  <data key="d4">127.015666</data>
+</node>
+<node id="창신_6">
+  <data key="d0">창신</data>
+  <data key="d1">6</data>
+  <data key="d2">창신</data>
+  <data key="d3">37.579772</data>
+  <data key="d4">127.015246</data>
+</node>
+<node id="보문_6">
+  <data key="d0">보문</data>
+  <data key="d1">6</data>
+  <data key="d2">보문</data>
+  <data key="d3">37.585293</data>
+  <data key="d4">127.019377</data>
+</node>
+<node id="안암_6">
+  <data key="d0">안암</data>
+  <data key="d1">6</data>
+  <data key="d2">안암</data>
+  <data key="d3">37.586261</data>
+  <data key="d4">127.02903</data>
+</node>
+<node id="고려대_6">
+  <data key="d0">고려대</data>
+  <data key="d1">6</data>
+  <data key="d2">고려대</data>
+  <data key="d3">37.59034</data>
+  <data key="d4">127.03626</data>
+</node>
+<node id="월곡_6">
+  <data key="d0">월곡</data>
+  <data key="d1">6</data>
+  <data key="d2">월곡</data>
+  <data key="d3">37.60192</data>
+  <data key="d4">127.041492</data>
+</node>
+<node id="상월곡_6">
+  <data key="d0">상월곡</data>
+  <data key="d1">6</data>
+  <data key="d2">상월곡</data>
+  <data key="d3">37.606392</data>
+  <data key="d4">127.048509</data>
+</node>
+<node id="돌곶이_6">
+  <data key="d0">돌곶이</data>
+  <data key="d1">6</data>
+  <data key="d2">돌곶이</data>
+  <data key="d3">37.610522</data>
+  <data key="d4">127.056419</data>
+</node>
+<node id="석계_6">
+  <data key="d0">석계</data>
+  <data key="d1">6</data>
+  <data key="d2">석계</data>
+  <data key="d3">37.614937</data>
+  <data key="d4">127.065922</data>
+</node>
+<node id="태릉입구_6">
+  <data key="d0">태릉입구</data>
+  <data key="d1">6</data>
+  <data key="d2">태릉입구</data>
+  <data key="d3">37.617319</data>
+  <data key="d4">127.074741</data>
+</node>
+<node id="화랑대_6">
+  <data key="d0">화랑대</data>
+  <data key="d1">6</data>
+  <data key="d2">화랑대</data>
+  <data key="d3">37.619875</data>
+  <data key="d4">127.084106</data>
+</node>
+<node id="봉화산_6">
+  <data key="d0">봉화산</data>
+  <data key="d1">6</data>
+  <data key="d2">봉화산</data>
+  <data key="d3">37.617293</data>
+  <data key="d4">127.091375</data>
+</node>
+<node id="신내_6">
+  <data key="d0">신내</data>
+  <data key="d1">6</data>
+  <data key="d2">신내</data>
+  <data key="d3">37.612571</data>
+  <data key="d4">127.104326</data>
+</node>
+<node id="장암_7">
+  <data key="d0">장암</data>
+  <data key="d1">7</data>
+  <data key="d2">장암</data>
+  <data key="d3">37.70015</data>
+  <data key="d4">127.053126</data>
+</node>
+<node id="도봉산_7">
+  <data key="d0">도봉산</data>
+  <data key="d1">7</data>
+  <data key="d2">도봉산</data>
+  <data key="d3">37.689131</data>
+  <data key="d4">127.046548</data>
+</node>
+<node id="수락산_7">
+  <data key="d0">수락산</data>
+  <data key="d1">7</data>
+  <data key="d2">수락산</data>
+  <data key="d3">37.677804</data>
+  <data key="d4">127.055314</data>
+</node>
+<node id="마들_7">
+  <data key="d0">마들</data>
+  <data key="d1">7</data>
+  <data key="d2">마들</data>
+  <data key="d3">37.664985</data>
+  <data key="d4">127.057701</data>
+</node>
+<node id="노원_7">
+  <data key="d0">노원</data>
+  <data key="d1">7</data>
+  <data key="d2">노원</data>
+  <data key="d3">37.654478</data>
+  <data key="d4">127.060555</data>
+</node>
+<node id="중계_7">
+  <data key="d0">중계</data>
+  <data key="d1">7</data>
+  <data key="d2">중계</data>
+  <data key="d3">37.645052</data>
+  <data key="d4">127.064084</data>
+</node>
+<node id="하계_7">
+  <data key="d0">하계</data>
+  <data key="d1">7</data>
+  <data key="d2">하계</data>
+  <data key="d3">37.636363</data>
+  <data key="d4">127.067999</data>
+</node>
+<node id="공릉_7">
+  <data key="d0">공릉</data>
+  <data key="d1">7</data>
+  <data key="d2">공릉</data>
+  <data key="d3">37.625642</data>
+  <data key="d4">127.072969</data>
+</node>
+<node id="태릉입구_7">
+  <data key="d0">태릉입구</data>
+  <data key="d1">7</data>
+  <data key="d2">태릉입구</data>
+  <data key="d3">37.617319</data>
+  <data key="d4">127.074741</data>
+</node>
+<node id="먹골_7">
+  <data key="d0">먹골</data>
+  <data key="d1">7</data>
+  <data key="d2">먹골</data>
+  <data key="d3">37.610638</data>
+  <data key="d4">127.077719</data>
+</node>
+<node id="중화_7">
+  <data key="d0">중화</data>
+  <data key="d1">7</data>
+  <data key="d2">중화</data>
+  <data key="d3">37.602604</data>
+  <data key="d4">127.079254</data>
+</node>
+<node id="상봉_7">
+  <data key="d0">상봉</data>
+  <data key="d1">7</data>
+  <data key="d2">상봉</data>
+  <data key="d3">37.595673</data>
+  <data key="d4">127.085708</data>
+</node>
+<node id="면목_7">
+  <data key="d0">면목</data>
+  <data key="d1">7</data>
+  <data key="d2">면목</data>
+  <data key="d3">37.588671</data>
+  <data key="d4">127.087503</data>
+</node>
+<node id="사가정_7">
+  <data key="d0">사가정</data>
+  <data key="d1">7</data>
+  <data key="d2">사가정</data>
+  <data key="d3">37.580912</data>
+  <data key="d4">127.088502</data>
+</node>
+<node id="용마산_7">
+  <data key="d0">용마산</data>
+  <data key="d1">7</data>
+  <data key="d2">용마산</data>
+  <data key="d3">37.573752</data>
+  <data key="d4">127.086802</data>
+</node>
+<node id="중곡_7">
+  <data key="d0">중곡</data>
+  <data key="d1">7</data>
+  <data key="d2">중곡</data>
+  <data key="d3">37.565877</data>
+  <data key="d4">127.084291</data>
+</node>
+<node id="군자_7">
+  <data key="d0">군자</data>
+  <data key="d1">7</data>
+  <data key="d2">군자</data>
+  <data key="d3">37.557151</data>
+  <data key="d4">127.079484</data>
+</node>
+<node id="어린이대공원_7">
+  <data key="d0">어린이대공원</data>
+  <data key="d1">7</data>
+  <data key="d2">어린이대공원</data>
+  <data key="d3">37.547962</data>
+  <data key="d4">127.07465</data>
+</node>
+<node id="건대입구_7">
+  <data key="d0">건대입구</data>
+  <data key="d1">7</data>
+  <data key="d2">건대입구</data>
+  <data key="d3">37.540882</data>
+  <data key="d4">127.071103</data>
+</node>
+<node id="뚝섬유원지_7">
+  <data key="d0">뚝섬유원지</data>
+  <data key="d1">7</data>
+  <data key="d2">뚝섬유원지</data>
+  <data key="d3">37.531558</data>
+  <data key="d4">127.066714</data>
+</node>
+<node id="청담_7">
+  <data key="d0">청담</data>
+  <data key="d1">7</data>
+  <data key="d2">청담</data>
+  <data key="d3">37.519097</data>
+  <data key="d4">127.051851</data>
+</node>
+<node id="강남구청_7">
+  <data key="d0">강남구청</data>
+  <data key="d1">7</data>
+  <data key="d2">강남구청</data>
+  <data key="d3">37.517185</data>
+  <data key="d4">127.04122</data>
+</node>
+<node id="학동_7">
+  <data key="d0">학동</data>
+  <data key="d1">7</data>
+  <data key="d2">학동</data>
+  <data key="d3">37.514262</data>
+  <data key="d4">127.031738</data>
+</node>
+<node id="논현_7">
+  <data key="d0">논현</data>
+  <data key="d1">7</data>
+  <data key="d2">논현</data>
+  <data key="d3">37.511108</data>
+  <data key="d4">127.021385</data>
+</node>
+<node id="반포_7">
+  <data key="d0">반포</data>
+  <data key="d1">7</data>
+  <data key="d2">반포</data>
+  <data key="d3">37.508171</data>
+  <data key="d4">127.011717</data>
+</node>
+<node id="고속터미널_7">
+  <data key="d0">고속터미널</data>
+  <data key="d1">7</data>
+  <data key="d2">고속터미널</data>
+  <data key="d3">37.503387</data>
+  <data key="d4">127.005055</data>
+</node>
+<node id="내방_7">
+  <data key="d0">내방</data>
+  <data key="d1">7</data>
+  <data key="d2">내방</data>
+  <data key="d3">37.48764</data>
+  <data key="d4">126.993541</data>
+</node>
+<node id="이수_7">
+  <data key="d0">이수</data>
+  <data key="d1">7</data>
+  <data key="d2">이수</data>
+  <data key="d3">37.485258</data>
+  <data key="d4">126.981766</data>
+</node>
+<node id="남성_7">
+  <data key="d0">남성</data>
+  <data key="d1">7</data>
+  <data key="d2">남성</data>
+  <data key="d3">37.484688</data>
+  <data key="d4">126.971108</data>
+</node>
+<node id="숭실대입구_7">
+  <data key="d0">숭실대입구</data>
+  <data key="d1">7</data>
+  <data key="d2">숭실대입구</data>
+  <data key="d3">37.496258</data>
+  <data key="d4">126.953649</data>
+</node>
+<node id="상도_7">
+  <data key="d0">상도</data>
+  <data key="d1">7</data>
+  <data key="d2">상도</data>
+  <data key="d3">37.50279</data>
+  <data key="d4">126.947949</data>
+</node>
+<node id="장승배기_7">
+  <data key="d0">장승배기</data>
+  <data key="d1">7</data>
+  <data key="d2">장승배기</data>
+  <data key="d3">37.504845</data>
+  <data key="d4">126.939025</data>
+</node>
+<node id="신대방삼거리_7">
+  <data key="d0">신대방삼거리</data>
+  <data key="d1">7</data>
+  <data key="d2">신대방삼거리</data>
+  <data key="d3">37.499717</data>
+  <data key="d4">126.928218</data>
+</node>
+<node id="보라매_7">
+  <data key="d0">보라매</data>
+  <data key="d1">7</data>
+  <data key="d2">보라매</data>
+  <data key="d3">37.499916</data>
+  <data key="d4">126.920112</data>
+</node>
+<node id="신풍_7">
+  <data key="d0">신풍</data>
+  <data key="d1">7</data>
+  <data key="d2">신풍</data>
+  <data key="d3">37.500107</data>
+  <data key="d4">126.909806</data>
+</node>
+<node id="대림_7">
+  <data key="d0">대림</data>
+  <data key="d1">7</data>
+  <data key="d2">대림</data>
+  <data key="d3">37.492984</data>
+  <data key="d4">126.896997</data>
+</node>
+<node id="남구로_7">
+  <data key="d0">남구로</data>
+  <data key="d1">7</data>
+  <data key="d2">남구로</data>
+  <data key="d3">37.486181</data>
+  <data key="d4">126.887372</data>
+</node>
+<node id="가산디지털단지_7">
+  <data key="d0">가산디지털단지</data>
+  <data key="d1">7</data>
+  <data key="d2">가산디지털단지</data>
+  <data key="d3">37.480376</data>
+  <data key="d4">126.882704</data>
+</node>
+<node id="철산_7">
+  <data key="d0">철산</data>
+  <data key="d1">7</data>
+  <data key="d2">철산</data>
+  <data key="d3">37.47616</data>
+  <data key="d4">126.868217</data>
+</node>
+<node id="광명사거리_7">
+  <data key="d0">광명사거리</data>
+  <data key="d1">7</data>
+  <data key="d2">광명사거리</data>
+  <data key="d3">37.47927</data>
+  <data key="d4">126.854854</data>
+</node>
+<node id="천왕_7">
+  <data key="d0">천왕</data>
+  <data key="d1">7</data>
+  <data key="d2">천왕</data>
+  <data key="d3">37.486699</data>
+  <data key="d4">126.838684</data>
+</node>
+<node id="온수_7">
+  <data key="d0">온수</data>
+  <data key="d1">7</data>
+  <data key="d2">온수</data>
+  <data key="d3">37.492059</data>
+  <data key="d4">126.823294</data>
+</node>
+<node id="암사역사공원_8">
+  <data key="d0">암사역사공원</data>
+  <data key="d1">8</data>
+  <data key="d2">암사역사공원</data>
+</node>
+<node id="암사_8">
+  <data key="d0">암사</data>
+  <data key="d1">8</data>
+  <data key="d2">암사</data>
+  <data key="d3">37.550127</data>
+  <data key="d4">127.127521</data>
+</node>
+<node id="천호_8">
+  <data key="d0">천호</data>
+  <data key="d1">8</data>
+  <data key="d2">천호</data>
+  <data key="d3">37.53792</data>
+  <data key="d4">127.123179</data>
+</node>
+<node id="강동구청_8">
+  <data key="d0">강동구청</data>
+  <data key="d1">8</data>
+  <data key="d2">강동구청</data>
+  <data key="d3">37.530348</data>
+  <data key="d4">127.120461</data>
+</node>
+<node id="몽촌토성_8">
+  <data key="d0">몽촌토성</data>
+  <data key="d1">8</data>
+  <data key="d2">몽촌토성</data>
+  <data key="d3">37.517692</data>
+  <data key="d4">127.11274</data>
+</node>
+<node id="잠실_8">
+  <data key="d0">잠실</data>
+  <data key="d1">8</data>
+  <data key="d2">잠실</data>
+  <data key="d3">37.514649</data>
+  <data key="d4">127.104267</data>
+</node>
+<node id="석촌_8">
+  <data key="d0">석촌</data>
+  <data key="d1">8</data>
+  <data key="d2">석촌</data>
+  <data key="d3">37.505396</data>
+  <data key="d4">127.106995</data>
+</node>
+<node id="송파_8">
+  <data key="d0">송파</data>
+  <data key="d1">8</data>
+  <data key="d2">송파</data>
+  <data key="d3">37.49978</data>
+  <data key="d4">127.11212</data>
+</node>
+<node id="가락시장_8">
+  <data key="d0">가락시장</data>
+  <data key="d1">8</data>
+  <data key="d2">가락시장</data>
+  <data key="d3">37.493004</data>
+  <data key="d4">127.118279</data>
+</node>
+<node id="문정_8">
+  <data key="d0">문정</data>
+  <data key="d1">8</data>
+  <data key="d2">문정</data>
+  <data key="d3">37.485931</data>
+  <data key="d4">127.122473</data>
+</node>
+<node id="장지_8">
+  <data key="d0">장지</data>
+  <data key="d1">8</data>
+  <data key="d2">장지</data>
+  <data key="d3">37.478609</data>
+  <data key="d4">127.126229</data>
+</node>
+<node id="복정_8">
+  <data key="d0">복정</data>
+  <data key="d1">8</data>
+  <data key="d2">복정</data>
+  <data key="d3">37.471016</data>
+  <data key="d4">127.126746</data>
+</node>
+<node id="남위례_8">
+  <data key="d0">남위례</data>
+  <data key="d1">8</data>
+  <data key="d2">남위례</data>
+  <data key="d3">37.462839</data>
+  <data key="d4">127.139047</data>
+</node>
+<node id="산성_8">
+  <data key="d0">산성</data>
+  <data key="d1">8</data>
+  <data key="d2">산성</data>
+  <data key="d3">37.456886</data>
+  <data key="d4">127.149927</data>
+</node>
+<node id="남한산성입구_8">
+  <data key="d0">남한산성입구</data>
+  <data key="d1">8</data>
+  <data key="d2">남한산성입구</data>
+  <data key="d3">37.451568</data>
+  <data key="d4">127.159845</data>
+</node>
+<node id="단대오거리_8">
+  <data key="d0">단대오거리</data>
+  <data key="d1">8</data>
+  <data key="d2">단대오거리</data>
+  <data key="d3">37.445057</data>
+  <data key="d4">127.156735</data>
+</node>
+<node id="신흥_8">
+  <data key="d0">신흥</data>
+  <data key="d1">8</data>
+  <data key="d2">신흥</data>
+  <data key="d3">37.440952</data>
+  <data key="d4">127.14759</data>
+</node>
+<node id="수진_8">
+  <data key="d0">수진</data>
+  <data key="d1">8</data>
+  <data key="d2">수진</data>
+  <data key="d3">37.437575</data>
+  <data key="d4">127.140936</data>
+</node>
+<node id="모란_8">
+  <data key="d0">모란</data>
+  <data key="d1">8</data>
+  <data key="d2">모란</data>
+  <data key="d3">37.433888</data>
+  <data key="d4">127.129921</data>
+</node>
+<edge source="서울_1" target="시청_1">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.1</data>
+  <data key="d8">1</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="서울_1" target="서울_4">
+  <data key="d5">2.2167</data>
+  <data key="d6">2.2167</data>
+  <data key="d7">0.159</data>
+  <data key="d8">1-4</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="시청_1" target="종각_1">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.0</data>
+  <data key="d8">1</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="시청_1" target="시청_2">
+  <data key="d5">1.4</data>
+  <data key="d6">1.4</data>
+  <data key="d7">0.101</data>
+  <data key="d8">1-2</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="종각_1" target="종로3가_1">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.8</data>
+  <data key="d8">1</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="종로3가_1" target="종로5가_1">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.9</data>
+  <data key="d8">1</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="종로3가_1" target="종로3가_3">
+  <data key="d5">1.6333</data>
+  <data key="d6">1.6333</data>
+  <data key="d7">0.118</data>
+  <data key="d8">1-3</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="종로3가_1" target="종로3가_5">
+  <data key="d5">4.3333</data>
+  <data key="d6">4.3333</data>
+  <data key="d7">0.312</data>
+  <data key="d8">1-5</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="종로5가_1" target="동대문_1">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.8</data>
+  <data key="d8">1</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="동대문_1" target="동묘앞_1">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.6</data>
+  <data key="d8">1</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="동대문_1" target="동대문_4">
+  <data key="d5">2.7</data>
+  <data key="d6">2.7</data>
+  <data key="d7">0.194</data>
+  <data key="d8">1-4</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="동묘앞_1" target="신설동_1">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.7</data>
+  <data key="d8">1</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="동묘앞_1" target="동묘앞_6">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.096</data>
+  <data key="d8">1-6</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="신설동_1" target="제기동_1">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.9</data>
+  <data key="d8">1</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="신설동_1" target="신설동_2">
+  <data key="d5">2.2167</data>
+  <data key="d6">2.2167</data>
+  <data key="d7">0.159</data>
+  <data key="d8">1-2</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="제기동_1" target="청량리_1">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">1</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="시청_2" target="을지로입구_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.7</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="시청_2" target="충정로_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.1</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="을지로입구_2" target="을지로3가_2">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.8</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="을지로3가_2" target="을지로4가_2">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.6</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="을지로3가_2" target="을지로3가_3">
+  <data key="d5">2.0667</data>
+  <data key="d6">2.0667</data>
+  <data key="d7">0.149</data>
+  <data key="d8">2-3</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="을지로4가_2" target="동대문역사문화공원_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="을지로4가_2" target="을지로4가_5">
+  <data key="d5">1.0667</data>
+  <data key="d6">1.0667</data>
+  <data key="d7">0.077</data>
+  <data key="d8">2-5</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="동대문역사문화공원_2" target="신당_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.9</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="동대문역사문화공원_2" target="동대문역사문화공원_4">
+  <data key="d5">0.6333</data>
+  <data key="d6">0.6333</data>
+  <data key="d7">0.045</data>
+  <data key="d8">2-4</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="동대문역사문화공원_2" target="동대문역사문화공원_5">
+  <data key="d5">3.25</data>
+  <data key="d6">3.25</data>
+  <data key="d7">0.234</data>
+  <data key="d8">2-5</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="신당_2" target="상왕십리_2">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.9</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="신당_2" target="신당_6">
+  <data key="d5">3.3667</data>
+  <data key="d6">3.3667</data>
+  <data key="d7">0.242</data>
+  <data key="d8">2-6</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="상왕십리_2" target="왕십리_2">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.8</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="왕십리_2" target="한양대_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="왕십리_2" target="왕십리_5">
+  <data key="d5">1.2</data>
+  <data key="d6">1.2</data>
+  <data key="d7">0.086</data>
+  <data key="d8">2-5</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="한양대_2" target="뚝섬_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.1</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="뚝섬_2" target="성수_2">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.8</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="성수_2" target="건대입구_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.2</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="성수_2" target="용답_2">
+  <data key="d5">3.0</data>
+  <data key="d6">3.0</data>
+  <data key="d7">2.3</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="건대입구_2" target="구의_2">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.6</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="건대입구_2" target="건대입구_7">
+  <data key="d5">1.0667</data>
+  <data key="d6">1.0667</data>
+  <data key="d7">0.077</data>
+  <data key="d8">2-7</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="구의_2" target="강변_2">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.9</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="강변_2" target="잠실나루_2">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.8</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="잠실나루_2" target="잠실_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="잠실_2" target="잠실새내_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.2</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="잠실_2" target="잠실_8">
+  <data key="d5">2.6333</data>
+  <data key="d6">2.6333</data>
+  <data key="d7">0.19</data>
+  <data key="d8">2-8</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="잠실새내_2" target="종합운동장_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.2</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="종합운동장_2" target="삼성_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="삼성_2" target="선릉_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.3</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="선릉_2" target="역삼_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.2</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="역삼_2" target="강남_2">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.8</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="강남_2" target="교대_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.2</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="교대_2" target="서초_2">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.7</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="교대_2" target="교대_3">
+  <data key="d5">1.05</data>
+  <data key="d6">1.05</data>
+  <data key="d7">0.075</data>
+  <data key="d8">2-3</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="서초_2" target="방배_2">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.7</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="방배_2" target="사당_2">
+  <data key="d5">2.5</data>
+  <data key="d6">2.5</data>
+  <data key="d7">1.6</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="사당_2" target="낙성대_2">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.7</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="사당_2" target="사당_4">
+  <data key="d5">1.0333</data>
+  <data key="d6">1.0333</data>
+  <data key="d7">0.074</data>
+  <data key="d8">2-4</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="낙성대_2" target="서울대입구_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="서울대입구_2" target="봉천_2">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">1.0</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="봉천_2" target="신림_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.1</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="신림_2" target="신대방_2">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.8</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="신대방_2" target="구로디지털단지_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.1</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="구로디지털단지_2" target="대림_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.1</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="대림_2" target="신도림_2">
+  <data key="d5">2.5</data>
+  <data key="d6">2.5</data>
+  <data key="d7">1.8</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="대림_2" target="대림_7">
+  <data key="d5">3.8333</data>
+  <data key="d6">3.8333</data>
+  <data key="d7">0.276</data>
+  <data key="d8">2-7</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="신도림_2" target="문래_2">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.2</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="신도림_2" target="도림천_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="문래_2" target="영등포구청_2">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.9</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="영등포구청_2" target="당산_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.1</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="영등포구청_2" target="영등포구청_5">
+  <data key="d5">1.5333</data>
+  <data key="d6">1.5333</data>
+  <data key="d7">0.11</data>
+  <data key="d8">2-5</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="당산_2" target="합정_2">
+  <data key="d5">2.5</data>
+  <data key="d6">2.5</data>
+  <data key="d7">2.0</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="합정_2" target="홍대입구_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.1</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="합정_2" target="합정_6">
+  <data key="d5">1.1333</data>
+  <data key="d6">1.1333</data>
+  <data key="d7">0.082</data>
+  <data key="d8">2-6</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="홍대입구_2" target="신촌_2">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.3</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="신촌_2" target="이대_2">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.8</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="이대_2" target="아현_2">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.9</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="아현_2" target="충정로_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.8</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="충정로_2" target="충정로_5">
+  <data key="d5">2.95</data>
+  <data key="d6">2.95</data>
+  <data key="d7">0.212</data>
+  <data key="d8">2-5</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="용답_2" target="신답_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="신답_2" target="용두_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.9</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="용두_2" target="신설동_2">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.2</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="도림천_2" target="양천구청_2">
+  <data key="d5">2.5</data>
+  <data key="d6">2.5</data>
+  <data key="d7">1.7</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="양천구청_2" target="신정네거리_2">
+  <data key="d5">3.0</data>
+  <data key="d6">3.0</data>
+  <data key="d7">1.9</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="신정네거리_2" target="까치산_2">
+  <data key="d5">2.5</data>
+  <data key="d6">2.5</data>
+  <data key="d7">1.4</data>
+  <data key="d8">2</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="까치산_2" target="까치산_5">
+  <data key="d5">0.2333</data>
+  <data key="d6">0.2333</data>
+  <data key="d7">0.017</data>
+  <data key="d8">5-2</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="지축_3" target="구파발_3">
+  <data key="d5">3.0</data>
+  <data key="d6">3.0</data>
+  <data key="d7">1.5</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="구파발_3" target="연신내_3">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">2.0</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="연신내_3" target="불광_3">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.3</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="연신내_3" target="연신내_6">
+  <data key="d5">2.5167</data>
+  <data key="d6">2.5167</data>
+  <data key="d7">0.181</data>
+  <data key="d8">3-6</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="불광_3" target="녹번_3">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.1</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="불광_3" target="불광_6">
+  <data key="d5">1.3833</data>
+  <data key="d6">1.3833</data>
+  <data key="d7">0.1</data>
+  <data key="d8">3-6</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="녹번_3" target="홍제_3">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.6</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="홍제_3" target="무악재_3">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.9</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="무악재_3" target="독립문_3">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.1</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="독립문_3" target="경복궁_3">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.6</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="경복궁_3" target="안국_3">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.1</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="안국_3" target="종로3가_3">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="종로3가_3" target="을지로3가_3">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.6</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="종로3가_3" target="종로3가_5">
+  <data key="d5">1.6333</data>
+  <data key="d6">1.6333</data>
+  <data key="d7">0.117</data>
+  <data key="d8">3-5</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="을지로3가_3" target="충무로_3">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.7</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="충무로_3" target="동대입구_3">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.9</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="충무로_3" target="충무로_4">
+  <data key="d5">0.2333</data>
+  <data key="d6">0.2333</data>
+  <data key="d7">0.017</data>
+  <data key="d8">3-4</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="동대입구_3" target="약수_3">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.7</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="약수_3" target="금호_3">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.8</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="약수_3" target="약수_6">
+  <data key="d5">1.8</data>
+  <data key="d6">1.8</data>
+  <data key="d7">0.13</data>
+  <data key="d8">3-6</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="금호_3" target="옥수_3">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.8</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="옥수_3" target="압구정_3">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">2.1</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="압구정_3" target="신사_3">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.5</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="신사_3" target="잠원_3">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.9</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="잠원_3" target="고속터미널_3">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.2</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="고속터미널_3" target="교대_3">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.6</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="고속터미널_3" target="고속터미널_7">
+  <data key="d5">2.35</data>
+  <data key="d6">2.35</data>
+  <data key="d7">0.169</data>
+  <data key="d8">3-7</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="교대_3" target="남부터미널_3">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.9</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="남부터미널_3" target="양재_3">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.8</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="양재_3" target="매봉_3">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.2</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="매봉_3" target="도곡_3">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.8</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="도곡_3" target="대치_3">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.8</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="대치_3" target="학여울_3">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.8</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="학여울_3" target="대청_3">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.9</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="대청_3" target="일원_3">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.2</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="일원_3" target="수서_3">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.8</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="수서_3" target="가락시장_3">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.4</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="가락시장_3" target="경찰병원_3">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.8</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="가락시장_3" target="가락시장_8">
+  <data key="d5">0.4833</data>
+  <data key="d6">0.4833</data>
+  <data key="d7">0.035</data>
+  <data key="d8">3-8</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="경찰병원_3" target="오금_3">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.8</data>
+  <data key="d8">3</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="오금_3" target="오금_5">
+  <data key="d5">0.9</data>
+  <data key="d6">0.9</data>
+  <data key="d7">0.065</data>
+  <data key="d8">3-5</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="당고개_4" target="상계_4">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.2</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="상계_4" target="노원_4">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="노원_4" target="창동_4">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.4</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="노원_4" target="노원_7">
+  <data key="d5">3.8667</data>
+  <data key="d6">3.8667</data>
+  <data key="d7">0.278</data>
+  <data key="d8">4-7</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="창동_4" target="쌍문_4">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.3</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="쌍문_4" target="수유_4">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.5</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="수유_4" target="미아_4">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.4</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="미아_4" target="미아사거리_4">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.5</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="미아사거리_4" target="길음_4">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.3</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="길음_4" target="성신여대입구_4">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.4</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="성신여대입구_4" target="한성대입구_4">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="한성대입구_4" target="혜화_4">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.9</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="혜화_4" target="동대문_4">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.5</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="동대문_4" target="동대문역사문화공원_4">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.7</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="동대문역사문화공원_4" target="충무로_4">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.3</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="동대문역사문화공원_4" target="동대문역사문화공원_5">
+  <data key="d5">1.4833</data>
+  <data key="d6">1.4833</data>
+  <data key="d7">0.107</data>
+  <data key="d8">4-5</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="충무로_4" target="명동_4">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.7</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="명동_4" target="회현_4">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.7</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="회현_4" target="서울_4">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.9</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="서울_4" target="숙대입구_4">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="숙대입구_4" target="삼각지_4">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.2</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="삼각지_4" target="신용산_4">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.7</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="삼각지_4" target="삼각지_6">
+  <data key="d5">2.15</data>
+  <data key="d6">2.15</data>
+  <data key="d7">0.155</data>
+  <data key="d8">4-6</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="신용산_4" target="이촌_4">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.3</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="이촌_4" target="동작_4">
+  <data key="d5">3.0</data>
+  <data key="d6">3.0</data>
+  <data key="d7">2.7</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="동작_4" target="이수_4">
+  <data key="d5">2.5</data>
+  <data key="d6">2.5</data>
+  <data key="d7">1.8</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="이수_4" target="사당_4">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.1</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="이수_4" target="이수_7">
+  <data key="d5">2.3833</data>
+  <data key="d6">2.3833</data>
+  <data key="d7">0.171</data>
+  <data key="d8">4-7</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="사당_4" target="남태령_4">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.6</data>
+  <data key="d8">4</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="방화_5" target="개화산_5">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.9</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="개화산_5" target="김포공항_5">
+  <data key="d5">1.6667</data>
+  <data key="d6">1.6667</data>
+  <data key="d7">1.2</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="김포공항_5" target="송정_5">
+  <data key="d5">2.1667</data>
+  <data key="d6">2.1667</data>
+  <data key="d7">1.2</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="송정_5" target="마곡_5">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.1</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="마곡_5" target="발산_5">
+  <data key="d5">1.6667</data>
+  <data key="d6">1.6667</data>
+  <data key="d7">1.2</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="발산_5" target="우장산_5">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.1</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="우장산_5" target="화곡_5">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="화곡_5" target="까치산_5">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.2</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="까치산_5" target="신정_5">
+  <data key="d5">1.8333</data>
+  <data key="d6">1.8333</data>
+  <data key="d7">1.3</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="신정_5" target="목동_5">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="목동_5" target="오목교_5">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.9</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="오목교_5" target="양평_5">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">1.0</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="양평_5" target="영등포구청_5">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="영등포구청_5" target="영등포시장_5">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.9</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="영등포시장_5" target="신길_5">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.1</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="신길_5" target="여의도_5">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="여의도_5" target="여의나루_5">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">1.0</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="여의나루_5" target="마포_5">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.8</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="마포_5" target="공덕_5">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="공덕_5" target="애오개_5">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">1.1</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="공덕_5" target="공덕_6">
+  <data key="d5">1.0167</data>
+  <data key="d6">1.0167</data>
+  <data key="d7">0.073</data>
+  <data key="d8">5-6</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="애오개_5" target="충정로_5">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.9</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="충정로_5" target="서대문_5">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.7</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="서대문_5" target="광화문_5">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.1</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="광화문_5" target="종로3가_5">
+  <data key="d5">1.6667</data>
+  <data key="d6">1.6667</data>
+  <data key="d7">1.2</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="종로3가_5" target="을지로4가_5">
+  <data key="d5">1.6667</data>
+  <data key="d6">1.6667</data>
+  <data key="d7">1.0</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="을지로4가_5" target="동대문역사문화공원_5">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.9</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="동대문역사문화공원_5" target="청구_5">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.9</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="청구_5" target="신금호_5">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.9</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="청구_5" target="청구_6">
+  <data key="d5">1.45</data>
+  <data key="d6">1.45</data>
+  <data key="d7">0.104</data>
+  <data key="d8">5-6</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="신금호_5" target="행당_5">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.9</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="행당_5" target="왕십리_5">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.9</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="왕십리_5" target="마장_5">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.7</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="마장_5" target="답십리_5">
+  <data key="d5">1.6667</data>
+  <data key="d6">1.6667</data>
+  <data key="d7">1.0</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="답십리_5" target="장한평_5">
+  <data key="d5">1.6667</data>
+  <data key="d6">1.6667</data>
+  <data key="d7">1.2</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="장한평_5" target="군자_5">
+  <data key="d5">1.6667</data>
+  <data key="d6">1.6667</data>
+  <data key="d7">1.5</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="군자_5" target="아차산_5">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="군자_5" target="군자_7">
+  <data key="d5">1.05</data>
+  <data key="d6">1.05</data>
+  <data key="d7">0.075</data>
+  <data key="d8">5-7</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="아차산_5" target="광나루_5">
+  <data key="d5">1.8333</data>
+  <data key="d6">1.8333</data>
+  <data key="d7">1.5</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="광나루_5" target="천호_5">
+  <data key="d5">2.1667</data>
+  <data key="d6">2.1667</data>
+  <data key="d7">2.0</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="천호_5" target="강동_5">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="천호_5" target="천호_8">
+  <data key="d5">0.4833</data>
+  <data key="d6">0.4833</data>
+  <data key="d7">0.035</data>
+  <data key="d8">5-8</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="강동_5" target="길동_5">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.9</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="강동_5" target="둔촌동_5">
+  <data key="d5">1.8333</data>
+  <data key="d6">1.8333</data>
+  <data key="d7">1.2</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="길동_5" target="굽은다리_5">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="굽은다리_5" target="명일_5">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="명일_5" target="고덕_5">
+  <data key="d5">1.6667</data>
+  <data key="d6">1.6667</data>
+  <data key="d7">1.2</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="고덕_5" target="상일동_5">
+  <data key="d5">1.6667</data>
+  <data key="d6">1.6667</data>
+  <data key="d7">1.1</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="상일동_5" target="강일_5">
+  <data key="d5">1.8333</data>
+  <data key="d6">1.8333</data>
+  <data key="d7">0.8</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="강일_5" target="미사_5">
+  <data key="d5">1.8333</data>
+  <data key="d6">1.8333</data>
+  <data key="d7">1.7</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="미사_5" target="하남풍산_5">
+  <data key="d5">2.5</data>
+  <data key="d6">2.5</data>
+  <data key="d7">2.1</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="하남풍산_5" target="하남시청_5">
+  <data key="d5">1.8333</data>
+  <data key="d6">1.8333</data>
+  <data key="d7">1.3</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="하남시청_5" target="하남검단산_5">
+  <data key="d5">2.5</data>
+  <data key="d6">2.5</data>
+  <data key="d7">1.6</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="둔촌동_5" target="올림픽공원_5">
+  <data key="d5">1.6667</data>
+  <data key="d6">1.6667</data>
+  <data key="d7">1.4</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="올림픽공원_5" target="방이_5">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.8</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="방이_5" target="오금_5">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.9</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="오금_5" target="개롱_5">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.9</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="개롱_5" target="거여_5">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.9</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="거여_5" target="마천_5">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.9</data>
+  <data key="d8">5</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="응암_6" target="역촌_6">
+  <data key="d5">1.6667</data>
+  <data key="d6">1.6667</data>
+  <data key="d7">1.1</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="응암_6" target="구산_6">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.5</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="응암_6" target="새절_6">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.9</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="역촌_6" target="불광_6">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.8</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="불광_6" target="독바위_6">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.9</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="독바위_6" target="연신내_6">
+  <data key="d5">2.1667</data>
+  <data key="d6">2.1667</data>
+  <data key="d7">1.4</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="연신내_6" target="구산_6">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.9</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="새절_6" target="증산_6">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.9</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="증산_6" target="디지털미디어시티_6">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">1.1</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="디지털미디어시티_6" target="월드컵경기장_6">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="월드컵경기장_6" target="마포구청_6">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="마포구청_6" target="망원_6">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">1.0</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="망원_6" target="합정_6">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.8</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="합정_6" target="상수_6">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="상수_6" target="광흥창_6">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.9</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="광흥창_6" target="대흥_6">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="대흥_6" target="공덕_6">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.9</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="공덕_6" target="효창공원앞_6">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.9</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="효창공원앞_6" target="삼각지_6">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.2</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="삼각지_6" target="녹사평_6">
+  <data key="d5">1.6667</data>
+  <data key="d6">1.6667</data>
+  <data key="d7">1.1</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="녹사평_6" target="이태원_6">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="이태원_6" target="한강진_6">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="한강진_6" target="버티고개_6">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="버티고개_6" target="약수_6">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.7</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="약수_6" target="청구_6">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="청구_6" target="신당_6">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.7</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="신당_6" target="동묘앞_6">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.6</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="동묘앞_6" target="창신_6">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.9</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="창신_6" target="보문_6">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="보문_6" target="안암_6">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.9</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="안암_6" target="고려대_6">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="고려대_6" target="월곡_6">
+  <data key="d5">1.6667</data>
+  <data key="d6">1.6667</data>
+  <data key="d7">1.4</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="월곡_6" target="상월곡_6">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="상월곡_6" target="돌곶이_6">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="돌곶이_6" target="석계_6">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">1.0</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="석계_6" target="태릉입구_6">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="태릉입구_6" target="화랑대_6">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.9</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="태릉입구_6" target="태릉입구_7">
+  <data key="d5">0.6333</data>
+  <data key="d6">0.6333</data>
+  <data key="d7">0.046</data>
+  <data key="d8">6-7</data>
+  <data key="d9">transfer</data>
+</edge>
+<edge source="화랑대_6" target="봉화산_6">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.7</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="봉화산_6" target="신내_6">
+  <data key="d5">4.5</data>
+  <data key="d6">4.5</data>
+  <data key="d7">1.3</data>
+  <data key="d8">6</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="장암_7" target="도봉산_7">
+  <data key="d5">4.5</data>
+  <data key="d6">4.5</data>
+  <data key="d7">1.4</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="도봉산_7" target="수락산_7">
+  <data key="d5">2.3333</data>
+  <data key="d6">2.3333</data>
+  <data key="d7">1.6</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="수락산_7" target="마들_7">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.4</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="마들_7" target="노원_7">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.2</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="노원_7" target="중계_7">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">1.1</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="중계_7" target="하계_7">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">1.0</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="하계_7" target="공릉_7">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.3</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="공릉_7" target="태릉입구_7">
+  <data key="d5">1.0</data>
+  <data key="d6">1.0</data>
+  <data key="d7">0.8</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="태릉입구_7" target="먹골_7">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.9</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="먹골_7" target="중화_7">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.9</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="중화_7" target="상봉_7">
+  <data key="d5">1.8333</data>
+  <data key="d6">1.8333</data>
+  <data key="d7">1.0</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="상봉_7" target="면목_7">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="면목_7" target="사가정_7">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.9</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="사가정_7" target="용마산_7">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="용마산_7" target="중곡_7">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.9</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="중곡_7" target="군자_7">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">1.1</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="군자_7" target="어린이대공원_7">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">1.1</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="어린이대공원_7" target="건대입구_7">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.8</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="건대입구_7" target="뚝섬유원지_7">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="뚝섬유원지_7" target="청담_7">
+  <data key="d5">2.5</data>
+  <data key="d6">2.5</data>
+  <data key="d7">2.0</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="청담_7" target="강남구청_7">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.1</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="강남구청_7" target="학동_7">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.9</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="학동_7" target="논현_7">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">1.0</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="논현_7" target="반포_7">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.9</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="반포_7" target="고속터미널_7">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">0.9</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="고속터미널_7" target="내방_7">
+  <data key="d5">2.5</data>
+  <data key="d6">2.5</data>
+  <data key="d7">2.2</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="내방_7" target="이수_7">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="이수_7" target="남성_7">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">1.0</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="남성_7" target="숭실대입구_7">
+  <data key="d5">2.5</data>
+  <data key="d6">2.5</data>
+  <data key="d7">2.0</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="숭실대입구_7" target="상도_7">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.9</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="상도_7" target="장승배기_7">
+  <data key="d5">2.5</data>
+  <data key="d6">2.5</data>
+  <data key="d7">0.9</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="장승배기_7" target="신대방삼거리_7">
+  <data key="d5">1.8333</data>
+  <data key="d6">1.8333</data>
+  <data key="d7">1.2</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="신대방삼거리_7" target="보라매_7">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="보라매_7" target="신풍_7">
+  <data key="d5">2.3333</data>
+  <data key="d6">2.3333</data>
+  <data key="d7">0.9</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="신풍_7" target="대림_7">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.4</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="대림_7" target="남구로_7">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.1</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="남구로_7" target="가산디지털단지_7">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.8</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="가산디지털단지_7" target="철산_7">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.4</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="철산_7" target="광명사거리_7">
+  <data key="d5">1.8333</data>
+  <data key="d6">1.8333</data>
+  <data key="d7">1.3</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="광명사거리_7" target="천왕_7">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.7</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="천왕_7" target="온수_7">
+  <data key="d5">2.3333</data>
+  <data key="d6">2.3333</data>
+  <data key="d7">1.5</data>
+  <data key="d8">7</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="암사역사공원_8" target="암사_8">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.1</data>
+  <data key="d8">8</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="암사_8" target="천호_8">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.3</data>
+  <data key="d8">8</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="천호_8" target="강동구청_8">
+  <data key="d5">1.3333</data>
+  <data key="d6">1.3333</data>
+  <data key="d7">0.9</data>
+  <data key="d8">8</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="강동구청_8" target="몽촌토성_8">
+  <data key="d5">2.0</data>
+  <data key="d6">2.0</data>
+  <data key="d7">1.6</data>
+  <data key="d8">8</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="몽촌토성_8" target="잠실_8">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">8</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="잠실_8" target="석촌_8">
+  <data key="d5">1.8333</data>
+  <data key="d6">1.8333</data>
+  <data key="d7">1.2</data>
+  <data key="d8">8</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="석촌_8" target="송파_8">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.9</data>
+  <data key="d8">8</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="송파_8" target="가락시장_8">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">8</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="가락시장_8" target="문정_8">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.9</data>
+  <data key="d8">8</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="문정_8" target="장지_8">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.9</data>
+  <data key="d8">8</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="장지_8" target="복정_8">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.9</data>
+  <data key="d8">8</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="복정_8" target="남위례_8">
+  <data key="d5">1.8333</data>
+  <data key="d6">1.8333</data>
+  <data key="d7">1.5</data>
+  <data key="d8">8</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="남위례_8" target="산성_8">
+  <data key="d5">1.6667</data>
+  <data key="d6">1.6667</data>
+  <data key="d7">1.2</data>
+  <data key="d8">8</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="산성_8" target="남한산성입구_8">
+  <data key="d5">2.1667</data>
+  <data key="d6">2.1667</data>
+  <data key="d7">1.3</data>
+  <data key="d8">8</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="남한산성입구_8" target="단대오거리_8">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">8</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="단대오거리_8" target="신흥_8">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.8</data>
+  <data key="d8">8</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="신흥_8" target="수진_8">
+  <data key="d5">1.1667</data>
+  <data key="d6">1.1667</data>
+  <data key="d7">0.9</data>
+  <data key="d8">8</data>
+  <data key="d9">run</data>
+</edge>
+<edge source="수진_8" target="모란_8">
+  <data key="d5">1.5</data>
+  <data key="d6">1.5</data>
+  <data key="d7">1.0</data>
+  <data key="d8">8</data>
+  <data key="d9">run</data>
+</edge>
+</graph></graphml>

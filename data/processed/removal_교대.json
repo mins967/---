@@ -1,0 +1,18 @@
+{
+  "station": "교대",
+  "removed_nodes": [
+    "교대_2",
+    "교대_3"
+  ],
+  "n_removed_nodes": 2,
+  "n_remaining_nodes": 275,
+  "efficiency_before": 0.06285729,
+  "efficiency_after": 0.06136286,
+  "damage_D": 0.02377499,
+  "damage_percent": 2.3775,
+  "disconnect_ratio": 0.0,
+  "n_disconnected_pairs": 0,
+  "n_comparable_pairs": 37675,
+  "mean_time_increase_ratio": 0.05655797,
+  "mean_time_increase_percent": 5.6558
+}

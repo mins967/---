@@ -1,0 +1,11 @@
+﻿source,line,original_name,normalized_name
+coordinates,4,총신대입구,이수
+coordinates,7,총신대입구,이수
+segments,1,서울역,서울
+segments,4,서울역,서울
+segments,4,총신대입구,이수
+segments,6,신내역,신내
+segments,7,자양,뚝섬유원지
+transfers,1,서울역,서울
+transfers,4,서울역,서울
+transfers,4,총신대입구,이수
